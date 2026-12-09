@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Mountain</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js" defer></script>
+  <script src="sketch.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>The Mountain</h1>
+    <small>AN INVERTED UTOPIA</small>
+  </header>
+
+  <aside>
+    <small>WORLD TIME</small>
+    <strong id="world">0 DAYS</strong>
+    <small>YOUR TIME</small>
+    <strong id="personal">0 DAYS</strong>
+    <small id="height">0000 M</small><br>
+    <small id="ratio">1.00× WORLD RATE</small>
+  </aside>
+
+  <div id="rail">
+    <div id="indicator"></div>
+  </div>
+
+  <footer>
+    <button id="overview" aria-pressed="false">OVERVIEW</button>
+    <button id="daynight" aria-pressed="true">DAY / NIGHT</button>
+    <span id="hint">↑ ASCEND</span>
+  </footer>
+
+  <section id="record" aria-live="polite">
+    <button id="close">CLOSE</button>
+    <small id="recordId"></small>
+    <h2 id="name"></h2>
+    <p id="desc"></p>
+    <p id="question" class="question"></p>
+  </section>
+
+  <div id="loading">Loading…</div>
+</body>
+</html>
