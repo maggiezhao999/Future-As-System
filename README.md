@@ -19,3 +19,4 @@ This project imagines a future world that is a magical mountain where time flows
 
 Built with HTML, CSS, JavaScript, and p5.js. The visual mountain environment is generated through Perlin noise, line halftone, and geometric patterns.
 
+The project incorporates data visualization, transformation, and mapping. AI was used to help clarify the mathematical functions and logic behind the changing speed of time.
